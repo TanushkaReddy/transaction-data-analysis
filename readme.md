@@ -19,8 +19,7 @@ The analysis focuses on understanding **sales trends, customer behavior, service
 
 ## 🛠 Tools Used
 - Python  
-- Pandas  
-- Matplotlib  
+- Pandas   
 - CSV Dataset
 
 ---
@@ -31,24 +30,3 @@ The analysis focuses on understanding **sales trends, customer behavior, service
 - Grouping and aggregation using Pandas
 - Trend analysis and comparisons
 - Insight generation for business decisions
-
----
-
-## 📈 Project Focus
-✔ Sales and revenue analysis  
-✔ Customer analytics  
-✔ Product and service performance  
-✔ Seasonal trends  
-✔ Geographic insights  
-✔ Payment method analysis
-
----
-
-## 📌 Author
-**Tanushka Reddy**  
-Data Science | Python | Pandas | Data Analytics
-
----
-
-✨ *A concise portfolio project showcasing practical data analysis skills using Python and Pandas.*
-
